@@ -18,6 +18,8 @@ The collection site already has one visualization which abstracts the given data
 Instead, you can also use this map view which shows all the items available per region. To make things easier you can zoom in on each location multiple times. The zooming replaces the toggling.
 ![0a2979ee2eb634efb8c5b828240d6293](https://user-images.githubusercontent.com/8048514/68116130-5c941b00-fefa-11e9-94f2-278f0c4398c4.gif)
 
+I can adopt this approach to my concept by looking at the collection site and abstracting difficult to understand data. 
+
 # Concepts
 ## 00 Concepts from the client
 Here are the three concepts they would like to see.
