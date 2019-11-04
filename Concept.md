@@ -41,6 +41,19 @@ These concepts are examples of which data they are interested in off seeing. The
 Instead of showing one graph, it would be interesting to work with multiple types of graphs. Not only could this be interesting for the assignment, but for me personally as well. 
 - A dashboard show multiple stats which together show the entire view
 
-## 03 Abstraction
+# Concept
+- Top 10 most common categories (Based on the thesaurus category Functional categories, from death to 
+Becomes all categories
 
+## Examples
+### Sun burst
+![d2a2cb346450f830eacc384b9be99c0c](https://user-images.githubusercontent.com/8048514/68124898-aee03680-ff10-11e9-96fd-aaa3b4432813.gif)
 
+### Tree map
+![2e7c69340158921de77cc5460fa815cd](https://user-images.githubusercontent.com/8048514/68124900-b0116380-ff10-11e9-882f-bde43c4ca476.gif)
+
+I asked Laurens to what degree can I follow this example.
+Conditions
+- You should understand the code
+- All the code you didn't write can't be evaluated
+- Add extra functionality (controls(go back), data which shows current item) 
