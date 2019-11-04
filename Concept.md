@@ -41,4 +41,6 @@ These concepts are examples of which data they are interested in off seeing. The
 Instead of showing one graph, it would be interesting to work with multiple types of graphs. Not only could this be interesting for the assignment, but for me personally as well. 
 - A dashboard show multiple stats which together show the entire view
 
+## 03 Abstraction
+
 
