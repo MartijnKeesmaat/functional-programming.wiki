@@ -76,6 +76,9 @@ Conditions
 
 [Double graph2](http://bl.ocks.org/NPashaP/96447623ef4d342ee09b)
 
+## Data
+- Maybe show the 10 biggest graphs and then work with that data
+
 
 
 
