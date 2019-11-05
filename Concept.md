@@ -80,9 +80,7 @@ Conditions
 - Maybe show the 10 biggest graphs and then work with that data
 
 
-
-
-
-
-
+So what I want is to display each category with their respective sub-categories.
+Then show information based on each category. Information like the materials each category has.
+This is a problem. It's a huge amount of data to process. I think it's wise to separate these categories. First focus on the categories and then when there is room to work with, we can improve that.
 
