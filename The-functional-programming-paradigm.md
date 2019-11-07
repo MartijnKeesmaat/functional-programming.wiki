@@ -72,8 +72,7 @@ There's no accepted definition of functional programming language. However, ther
 - Recursion (a function that calls itself)
 - Currying (the arity(n of args) equals one)
 
-- first class functions
-- Which allows for higher-order funtions
+Javascript can support all of these. However, they are not required. If you mutate a variable in JS you won't receive any errors. Javascript is an interesting language since it's flexible. It's also loosely typed which doesn't require to define what type your variables have. All this can make Javascript great, but also error sensitive. Before I dive deeper into the flexibility of JS, I should stop with this message: "Javascript is not strictly a functional language, but it supports the traits of one".
 
 # What are the alternatives to functional
 [Wiki](https://en.wikipedia.org/wiki/Programming_paradigm), Danny
