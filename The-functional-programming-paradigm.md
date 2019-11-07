@@ -62,6 +62,75 @@ In other words, it restructures a function so it takes one argument, then return
 
 This is useful in your program if you can't supply all the arguments to a function at one time. You can save each function call into a variable, which will hold the returned function reference that takes the next argument when it's available. Here's an example using the curried function in the example above:
 
-
 # What makes Javascript functional
+- first class functions
+- Which allows for higher-order funtions
+
 # What are the alternatives to functional
+[Wiki](https://en.wikipedia.org/wiki/Programming_paradigm), Danny
+
+Imperative in which the programmer instructs the machine how to change its state,
+- procedural which groups instructions into procedures,
+- object-oriented which groups instructions together with the part of the state they operate on,
+
+Declarative in which the programmer merely declares properties of the desired result, but not how to compute it
+- functional in which the desired result is declared as the value of a series of function applications,
+logic in which the desired result is declared as the answer to a question about a system of facts and rules,
+- mathematical in which the desired result is declared as the solution of an optimization problem
+
+## Is React imperative?
+When I read that I was wondering if React is imperative. Since React works primarily with the state. This [Stack Overflow thread](https://stackoverflow.com/questions/33655534/difference-between-declarative-and-imperative-in-react-js) provides a lot of valuable answers to this question.
+
+I found this answer to be the clearest:
+
+It is best to compare React (declarative) and jQuery (imperative) to show you the differences.
+
+In React, you only need to describe the final state of your UI in the render() method, without worrying about how to transition from previous UI state to the new UI state. E.g.,
+
+```
+render() {
+  const { price, volume } = this.state;
+  const totalPrice = price * volume;
+
+  return (
+    <div>
+      <Label value={price} className={price > 100 ? 'expensive' : 'cheap'} ... />
+      <Label value={volume} className={volume > 1000 ? 'high' : 'low'} ... />
+      <Label value={totalPrice} ... />
+      ...
+    </div>
+  )
+}
+```
+
+On the other hand, jQuery requires you to transition your UI state imperatively, e.g, selecting the label element and update its text and CSS:
+
+```
+onPriceUpdated(price) {
+  $("#price-label").val(price);
+  $("#price-label").toggleClass('expansive', price > 100);
+  $("#price-label").toggleClass('cheap', price < 100);
+  updateTotalPrice();
+}
+
+onVolumeUpdated(volume) {
+  $("#volume-label").val(volume);
+  $("#volume-label").toggleClass('high', volume > 1000);
+  $("#volume-label").toggleClass('low', volume < 1000);
+  updateTotalPrice();
+}
+
+updateTotalPrice() {
+  const totalPrice = price * volume;
+  $("#total-price-label").val(totalPrice);
+  ...
+}
+```
+
+So after reading this. Why would one ever use this imperative style of coding?
+
+This [article](https://www.journaldev.com/8693/functional-imperative-object-oriented-programming-comparison) presents an argument that makes sense.
+
+We should use OOP when:
+> we are going to be performing few operations on lots of different variants that have common behavior.
+In other words, when we have more things with few operations.
