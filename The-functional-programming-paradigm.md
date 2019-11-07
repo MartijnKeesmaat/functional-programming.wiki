@@ -62,7 +62,16 @@ In other words, it restructures a function so it takes one argument, then return
 
 This is useful in your program if you can't supply all the arguments to a function at one time. You can save each function call into a variable, which will hold the returned function reference that takes the next argument when it's available. Here's an example using the curried function in the example above:
 
-# What makes Javascript functional
+# Is Javascript a functional language?
+In short no, but it can be. 
+
+There's no accepted definition of functional programming language. However, there are [common traits](https://lukajcb.github.io/blog/functional/2016/07/31/what-makes-a-language-functional.html). Usually, a functional language needs these things
+- First-class functions (functions that can be used as a value)
+- Lambda Expressions (anonymous functions)
+- Immutability (not allowed to update/overwrite data)
+- Recursion (a function that calls itself)
+- Currying (the arity(n of args) equals one)
+
 - first class functions
 - Which allows for higher-order funtions
 
