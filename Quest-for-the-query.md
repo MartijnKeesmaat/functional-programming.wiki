@@ -177,3 +177,6 @@ fetchDataFromQuery(
   handleFetchMaterialPerCategory
 );
 ```
+
+![image](https://user-images.githubusercontent.com/8048514/68397561-ab98b500-0173-11ea-862a-9f418d5466c2.png)
+Now I have this array with 19 items. Each item represents a category that has a name, value and material array. The material also has a name and value.
