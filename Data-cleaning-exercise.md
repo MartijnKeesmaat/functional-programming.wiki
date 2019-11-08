@@ -1,3 +1,12 @@
+De dataset heeft 5 variaties in de kleur ogen row:
+- #000000
+- #fff
+- 000000
+- bruin
+- 
+
+
+### Complete script
 ```
 fetch('data.json')
   .then(response => response.json())
