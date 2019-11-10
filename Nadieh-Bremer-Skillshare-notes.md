@@ -1,4 +1,3 @@
-# Nadieh Bremer Skillshare course
 # #1 Combining charts
 - When you have a lot of variables
 - 5, 6 or 7 variable
