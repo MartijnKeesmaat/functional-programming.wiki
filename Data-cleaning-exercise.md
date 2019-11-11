@@ -64,7 +64,7 @@ const addMissingHex = colorArr => {
 };
 ```
 
-### Complete script
+# Complete script
 ```
 fetch('data.json')
   .then(response => response.json())
