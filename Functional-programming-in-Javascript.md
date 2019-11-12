@@ -1,12 +1,12 @@
 # What is functional programming
 Functional programming is a style of programming where solutions are simple, isolated functions, without any side effects outside of the function scope.
 
-### It comes down to these three points
+### According to FCC it comes down to these points
 1. Isolated functions - there is no dependence on the state of the program, which includes global variables that are subject to change
 2. Pure functions - the same input always gives the same output
 3. Functions with limited side effects - any changes, or mutations, to the state of the program outside the function are carefully controlled
 
-As Danny used in his presentation (example from FCC)
+As Danny used in his presentation
 > INPUT -> PROCESS -> OUTPUT
 
 ## The death of for loops
