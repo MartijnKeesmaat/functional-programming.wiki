@@ -1,22 +1,19 @@
 # Proof of concept
-The first concept was to show the categories with their respective sub-categories. Retrieving the relation of each category proved to be difficult. It was not possible with just one query. What could be possible is to write a new query for each main category and then one for their sub-categories. Then we would display the data into a sun-burst like this. Which seems difficult to re-create. I also wasn't really excited about just showing the categories. It would be more fun to show multiple types of data.
+The first concept was to show the categories with their respective sub-categories. Retrieving the relation of each category proved to be difficult. It is not possible with just one query. What could be possible is to write a new query for each main category, then one for their sub-categories and then one for every sub-sub-category. Then we would display the data into a sun-burst like this. 
+
 ![](https://user-images.githubusercontent.com/8048514/68124898-aee03680-ff10-11e9-96fd-aaa3b4432813.gif)
+This diagram seems difficult to re-create. Which requires me to copy a big part of the code to get it to work. I am also not excited about just showing the categories. It would be more fun to show multiple types of data.
+
 
 # Material per category
 The next goal was to combine two visualizations Rik asked for: 
-1. The categories
-2. Materials
+1. Top 10 categories
+2. Top 10 Materials
 
-The technical concept is simple, create a graph based on the categories and use that data to populate a new graph with the most used materials.
+The technical concept is simple, create a graph based on the categories and use that data to populate a new graph with the most used materials in said category.
 
 ## Process
 Together with Mohamad, I spend two days trying to achieve the desired result.
-
-- de hoofdcategorien wilde we ophalen door broader of narrower te gebruiken, maar lukte niet (niet elke categorie heeft dezelfde levels)
-- oplossing, er is een hoofdcategorie die heet functionele ... als je dan narrow gebruikt heb je de hoofdcategorien die je op de site ziet
-- samengewerkt met mohammed, hij gaat de landen laten zien op bases van de categorien. Ik laat de materialen zien op de bases van de categorien
-- Obj count wordt gebruikt als schaal/value. Dit werkt voor de materialen apart, niet voor de cat. + material
-
 
 First, we used this approach of using a lot of `skos:broader`s to get the top level.
 
@@ -40,7 +37,9 @@ GROUP BY ?matrialLabel
 ORDER BY DESC(?matrialCount)
 LIMIT 11
 ```
+
 Then we realized that there is a category above all categories called `functionele voorwerpen`. This termmaster can be selected in the query and then be used with `skos:narrower` to get all the top levels.
+
 
 ``` javascript
 #+ summary: Get titles meestvoorkomende catogrieen
