@@ -75,7 +75,9 @@ There's no accepted definition of functional programming language. However, ther
 Javascript can support all of these. However, they are not required. If you mutate a variable in JS you won't receive any errors. Javascript is an interesting language since it's flexible. It's also loosely typed which doesn't require to define what type your variables have. All this can make Javascript great, but also error sensitive. Before I dive deeper into the flexibility of JS, I should stop with this message: "Javascript is not strictly a functional language, but it supports the traits of one".
 
 # What are the alternatives to functional
-[Wiki](https://en.wikipedia.org/wiki/Programming_paradigm), Danny
+In class, Danny showed us how to get a good overview of a subject. Our subject being functional programming. What you do is search your subject's wiki page. Then in the side-bar you will see an tree view which you can traverse. If you do this with functional programming you end up at the wiki page of [programming paradigms](https://en.wikipedia.org/wiki/Programming_paradigm).
+
+Here you will see that there are two main types of programming. Each one has their respective paradigms:
 
 Imperative in which the programmer instructs the machine how to change its state,
 - procedural which groups instructions into procedures,
