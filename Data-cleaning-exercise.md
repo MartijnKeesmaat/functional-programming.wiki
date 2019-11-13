@@ -6,7 +6,7 @@ For this assignment, I used the definition from FreeCodeCamp:
 2. Pure functions - the same input always gives the same output
 3. Functions with limited side effects - any changes, or mutations, to the state of the program outside the function are carefully controlled
 
-### Goal
+### What is the goal of the data cleaning exercise?
 The original dataset has 5 ways the values have been filled in.  
 - #000000
 - #fff
@@ -14,7 +14,7 @@ The original dataset has 5 ways the values have been filled in.
 - bruin
 - 
 
-The goal is to end up with an array with only valid hex colors. This means a hash sign followed by either 3 or 6 values. These values can be a number from 0-9 or a letter from a-f. The letters can be lowercase and uppercase. If a value has these characteristics but misses the hash, we'll add it. If there is a color name we check if we have same name stored in our object and then replace that value for a hex. If there is an empty value we replace it with null. These values will not be removed since each value comes from a student. If the empty value would be removed then the order of colors wouldn't equal the order of students.
+The goal is to end up with an array with only valid hex colors. This means a hash sign followed by either 3 or 6 values. These values can be a number from 0-9 or a letter from a-f. The letters can be lowercase and uppercase. If a value has these characteristics but misses the hash, we'll add it. If there is a color name we check if we have the same name stored in our object and then replace that value for a hex. If there is an empty value we replace it with null. These values will not be removed since each value comes from a student. If the empty value would be removed then the order of colors wouldn't equal the order of students.
 
 
 # 1 - Fetch and handle the data 
@@ -49,7 +49,7 @@ const filterEmpties = arr =>
 ```
 
 # 4 - Convert color names to hex
-So, this function is a bit experimental. It doesn't work dynamically yet. The idea of this function is that it checks the string with a value in an object. This object contains string with a color name and a respective hex value. Some people type in a string like: "Groen, grijs". Therefore I couldn't check if it equals the string and used includes.
+So, this function is a bit experimental. It doesn't work dynamically yet. The idea of this function is that it checks the string with a value in an object. This object contains a string with a color name and a respective hex value. Some people type in a string like: "Groen, grijs". Therefore I couldn't check if it equals the string and used includes.
 
 ``` javascript
 // Check each color name and return hex
