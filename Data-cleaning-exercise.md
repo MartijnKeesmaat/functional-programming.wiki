@@ -1,5 +1,10 @@
 ### Functional principles
-intro off the focus
+On the [Functional programming in Javascript](https://github.com/MartijnKeesmaat/functional-programming/wiki/Functional-programming-in-Javascript/_edit) page I look at what functional programming is and how to apply it.
+
+For this assignment, I used the definition from FreeCodeCamp:
+1. Isolated functions - there is no dependence on the state of the program, which includes global variables that are subject to change
+2. Pure functions - the same input always gives the same output
+3. Functions with limited side effects - any changes, or mutations, to the state of the program outside the function are carefully controlled
 
 ### Goal
 The original dataset has 5 ways the values have been filled in.  
