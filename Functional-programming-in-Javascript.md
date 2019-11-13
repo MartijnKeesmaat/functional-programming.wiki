@@ -29,8 +29,8 @@ The slice method returns a copy of certain elements of an array. It can take two
 > Use concat over push since it doesn't mutate the source
 
 Concatenation means to join items end to end. JavaScript offers the concat method for both strings and arrays that work in the same way. For arrays, the method is called on one, then another array is provided as the argument to concat, which is added to the end of the first array. It returns a new array and does not mutate either of the original arrays. Here's an example:
-
-```
+ 
+``` javascript
     [1, 2, 3].concat([4, 5, 6]);
     // Returns a new array [1, 2, 3, 4, 5, 6]
 
@@ -41,7 +41,7 @@ Concatenation means to join items end to end. JavaScript offers the concat metho
 ```
 
 ## Chaining
-```
+``` javascript
 function getRating(watchList){
   // Add your code below this line
   const moviesFound =   watchList.filter(i => i.Director = "Christopher Nolan");
@@ -97,7 +97,7 @@ It is best to compare React (declarative) and jQuery (imperative) to show you th
 
 In React, you only need to describe the final state of your UI in the render() method, without worrying about how to transition from previous UI state to the new UI state. E.g.,
 
-```
+``` javascript
 render() {
   const { price, volume } = this.state;
   const totalPrice = price * volume;
@@ -115,7 +115,7 @@ render() {
 
 On the other hand, jQuery requires you to transition your UI state imperatively, e.g, selecting the label element and update its text and CSS:
 
-```
+``` javascript
 onPriceUpdated(price) {
   $("#price-label").val(price);
   $("#price-label").toggleClass('expansive', price > 100);
