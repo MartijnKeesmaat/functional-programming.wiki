@@ -62,8 +62,12 @@ Conditions
 - Add extra functionality (controls(go back), data which shows current item) 
 
 
+# Current concept
+So what I want is to display each category with their respective sub-categories.
+Then show information based on each category. Information like the materials each category has.
+This is a problem. It's a huge amount of data to process. I think it's wise to separate these categories. First focus on the categories and then when there is room to work with, we can improve that.
 
-# Concept for real
+### In short
 - Help Rik with his exhibitions
 - He asked us to visualize the most common categories
 1. Show all the major categories with sub-categories in one view
@@ -72,15 +76,9 @@ Conditions
 4. So, in one view you see the category graph which enables the detail graph
 - Problems which data do I show in the detail graph, how to retrieve that data and how do I not crash my site when retrieving all this data?
 
+### Inspiration 
 [Double graph](http://bl.ocks.org/wizicer/f662a0b04425fc0f7489)
 
 [Double graph2](http://bl.ocks.org/NPashaP/96447623ef4d342ee09b)
 
-## Data
-- Maybe show the 10 biggest graphs and then work with that data
-
-
-So what I want is to display each category with their respective sub-categories.
-Then show information based on each category. Information like the materials each category has.
-This is a problem. It's a huge amount of data to process. I think it's wise to separate these categories. First focus on the categories and then when there is room to work with, we can improve that.
 
