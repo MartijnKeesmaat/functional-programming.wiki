@@ -1,3 +1,5 @@
+During the weekly checkup [Danny](https://github.com/dandevri) pointed me to the skillshare course of [Nadieh Bremer](https://www.skillshare.com/profile/Nadieh-Bremer/2481549). In her course, Nadieh talks about the concepts she uses to create graphs. It's her goal to show interesting and visually pleasing visualizations. She goes beyond the basics and creates something unique. In my current design, I implemented the techniques she described in her course. An example of this is combining the brusher from a timeline graph with a horizontal bar chart.
+
 # #1 Combining charts
 - When you have a lot of variables
 - 5, 6 or 7 variable
