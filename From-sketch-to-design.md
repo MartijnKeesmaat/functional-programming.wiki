@@ -1,9 +1,11 @@
+# Sketch
 This page illustrates the visual design choice I made. After watching the Skillshare course from [Nadieh Bremer](https://github.com/MartijnKeesmaat/functional-programming/wiki/Nadieh-Bremer-Skillshare-notes), I created this sketch which eventually became the design.
 
 ![schets](https://user-images.githubusercontent.com/8048514/68545927-029bc580-03d2-11ea-9fbc-49b96770b7a3.jpeg)
 
 During the weekly checkup, Danny pointed me to the Skillshare course of Nadieh Bremer. In her course, Nadieh talks about the concepts she uses to create graphs. It's her goal to show interesting and visually pleasing visualizations. She goes beyond the basics and creates something unique. In my current design, I implemented the techniques she described in her course. An example of this is combining the brusher from a timeline graph with a horizontal bar chart.
 
+# Visual design
 ![design](https://github.com/MartijnKeesmaat/functional-programming/blob/master/design/dashboard-design.jpg?raw=true)
 
 ### Layout & dominance
