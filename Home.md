@@ -19,6 +19,9 @@ In the final solution, I first fetch every main category with its respective ter
 
 [See the page](https://github.com/MartijnKeesmaat/functional-programming/wiki/Quest-for-the-query)
 
+<br>
+<br>
+
 # Notes & thoughts
 ## Functional programming in Javascript
 Functional programming is a style of programming where solutions are simple, isolated functions, without any side effects outside of the function scope. According to FCC it comes down to these points: Isolated functions - there is no dependence on the state of the program, which includes global variables that are subject to change. Pure functions - the same input always gives the same output. Functions with limited side effects - any changes, or mutations, to the state of the program outside the function are carefully controlled
