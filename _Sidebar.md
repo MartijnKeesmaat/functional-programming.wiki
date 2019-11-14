@@ -6,5 +6,5 @@
 
 ### Notes & thoughts
 - [Functional programming in JS](https://github.com/MartijnKeesmaat/functional-programming/wiki/Functional-programming-in-Javascript)
-- (Nadieh Bremer Skillshare)[https://github.com/MartijnKeesmaat/functional-programming/wiki/Nadieh-Bremer-Skillshare-notes]
+- [Nadieh Bremer Skillshare](https://github.com/MartijnKeesmaat/functional-programming/wiki/Nadieh-Bremer-Skillshare-notes)
 - [D3 @FreeCodeCamp](https://github.com/MartijnKeesmaat/functional-programming/wiki/Practicing-D3-with-Free-Code-Camp)
