@@ -6,11 +6,12 @@ During the weekly checkup, Danny pointed me to the Skillshare course of Nadieh B
 
 ![design](https://github.com/MartijnKeesmaat/functional-programming/blob/master/design/dashboard-design.jpg?raw=true)
 
+### Layout & dominance
 The layout is fairly straightforward. Since we read from left to right, I placed the bar chart first. This chart should be seen first. The most important inside the bar chart is the current category. The axes are minimally displayed. The other bars are also muted. This highlights the current bar well.
 
+### Color palette
 The color palette I created is inspired by this color palette from [ColorHunt]([colorhunt]https://colorhunt.co/palette/361). I was looking for a warm palette since I display materials like brick, paper, and wood. The palette from ColorHunt compliments this concept well. I then added another color and adjusted the yellow since it was a bit too bright. This made the color stand out too much.
 
-
-![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/56b83dfc-c1b6-41b1-b5da-72c1014d7eca/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAT73L2G45B42RZSMH%2F20191110%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20191110T145728Z&X-Amz-Expires=86400&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQCCFSgCy4Hh%2B6sMAjfnIrApXb25%2Fk7Y1GTj6EGU2%2BR%2FYgIgaQf%2Bd0nTTBXaOd1I%2FMyBhGeYWmT78Y7lR6s0sPl2qBcq2gII0v%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwyNzQ1NjcxNDkzNzAiDBRj3K6RW1pGUSdRfSquAl7B%2Ff0sF8HliXJN5I%2FMUMOCj1k8SQXUVvhEoadCgAJ2nCZU%2BLCN1mo3KyFZ6EMbbL3g98h%2BIT1kIhcOCcgNfrBFGbracz63E1xT1sq0QU5oXakcvpxXUdlnu3Lw9bbnATvFSMoiMeuDKlG%2FzTbWn%2FwcqBwTiPiwGB9JnmshtwwrUnCd37H5qgbCCmBbbSA8cIqspNtYvZnuFgvdlerRquS9u5L2ilTLwZal2Cmt4sj0vttunp80fp8Vc%2FkcFcDTwfyT3h2JkugjDP5LysIuMkPhOZfTnrMrtIIKCAz%2B4FwokBrzoiKiBiD5YU202IoBgmtSzJuFgtXYJ37CcY4OPm9PshdWoTceAP1Z%2BOuDrEHrsi0WIX2Gmctmx2Laue0bzJY2Wmkd4jpO1XEH4aEGMJicn%2B4FOs4CzWUwIcJaZgi9Np3cxpzSHEWqywtUaOhjmPTR%2Fp4ahGDWwtuu9sWdvsX3DEnAXoM1Vxp93SUY2hQNmgdL8ZP39yMaI46FiZewA%2FzIdZ0InVMlmSpE9LFL9o457J%2Fdmup2yAVG9UFnVpRvaxVBsWK8gRTo3%2BXcXR3ChXBf%2FlVOgVP6iDHK%2Bobp1x7KD6NnKbEDeWFBh2oKKZNEDBSInhTWDdOaPK6rKhafy4rJvavpqFX%2F12WtYF8ha4pH7VD2Mr4v4BmqULKYVGFHnciH1YNMqZ6NPT%2FMoN84QSpp%2BnLbnp6WxVKEslnabo8BWjAlpj1DaWb1uwJhIEnxRibXfaILH24KY1wYgXAqA%2Bqx79WHMKWI61hTKFQOoGp2lwDrVFxKlVVoUt7RZ6mYNiJXof%2BMtDT0ZuTM7HkHOZjY35%2BGEDoQhBJVQrxEpLRAB4%2Fyzw%3D%3D&X-Amz-Signature=14e87a2ae75067153350145ae4cf5263c8c107dd1bf4632e454f96ef898b3097&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
-
+### Type-treatment
+The type is kept simple. The type is not the element that should stand out in this UI, the visualization should. You notice that the type-treatment is muted which makes the graphs stand out more. The title does stand out. It's important that the users can quickly scan the title so that they can understand what they are looking at right away. Sans-serif is chosen since it comes across as more modern and works well for short pieces of text.
 
