@@ -77,8 +77,7 @@ This is a problem. It's a huge amount of data to process. I think it's wise to s
 - Problems which data do I show in the detail graph, how to retrieve that data and how do I not crash my site when retrieving all this data?
 
 ### Inspiration 
-[Double graph](http://bl.ocks.org/wizicer/f662a0b04425fc0f7489)
-
-[Double graph2](http://bl.ocks.org/NPashaP/96447623ef4d342ee09b)
+- [Double graph](http://bl.ocks.org/wizicer/f662a0b04425fc0f7489)
+- [Double graph2](http://bl.ocks.org/NPashaP/96447623ef4d342ee09b)
 
 
