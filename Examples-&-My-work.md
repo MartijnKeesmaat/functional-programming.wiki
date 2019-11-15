@@ -50,7 +50,7 @@ const addBarsToBarChart = (xScale, svg, categories, barheight, barSpacing) => {
 ## Add labels to the side
 I wrote this code myself since I followed the FCC tutorial. Using the same principles as the bar chart, I could now add the text. I wrote a capitalize function, which capitalizes each first letter of a string. Then I used a wrap function that I used from someone else. This is linked as a comment in the code.
 
-```
+``` javascript
 const addLabelsToBarChart = (svg, categories, labelWidth, barSpacing) => {
   svg
     .selectAll("text")
@@ -202,7 +202,7 @@ function addDefaultText(categories, width, height) {
 #### Adding a legend
 I also created a legend that shows a text and a circle that corresponds with the donut-chart. For this, I could use the same principles I learned from the FCC tutorial. 
 
-```
+``` javascript
 const addLegend = (categories, colorPalette) => {
   const legend = d3
     .select('.pie')
@@ -245,7 +245,7 @@ const showCategoryText = el => {
 ```
 
 This text is then reset by replacing the hover text with the default text. This is done on the `mouseout` event.
-```
+``` javascript
 const resetDonutText = (el, categories) => {
   el.on("mouseout", function () {
     d3.select('.donut-title').text(truncator(categories[1].name, 1));
