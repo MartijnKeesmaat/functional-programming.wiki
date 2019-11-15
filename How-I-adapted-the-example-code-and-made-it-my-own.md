@@ -47,9 +47,9 @@ Just 8 bars created with a `rect` elements that have a navy blue fill. Above tho
        .attr("fill", "navy")
 ``` 
 
-This is the code that creates these bars. Since I followed the FCC course I gained the basic knowledge to use D3. Then I used that basic knowledge, created a custom design and coded the graph.
+This is the code that creates these bars. Since I followed the FCC course I gained the basic knowledge of how to use D3. Then I used that basic knowledge, created a custom design and coded the graph.
 
-# How I adopted it
+# How I adopted the bar graph
 ![image](https://user-images.githubusercontent.com/8048514/68936625-3f353b80-079b-11ea-974f-0cb27ee50d40.png)
 Here you see the result I created from the example. 
 - Changed the orientation of the bars to horizontal.
@@ -78,7 +78,7 @@ const addBarsToBarChart = (xScale, svg, categories, barheight, barSpacing) => {
 ```
 
 ## Add labels to the side
-I wrote this code myself since I followed the FCC tutorial. Using the same principles as the bar chart, I could now add the text. I wrote a capitalize function, which capitalizes each first letter of a string. Then I used a wrap function that I used from someone else. This is linked as a comment in the code.
+I wrote this code myself. Since I followed the FCC tutorial I knew how to dynamically add text elements. Using the same principles as the bar chart, I could now add the text. I wrote a capitalize function, which capitalizes each first letter of a string. Then I used a wrap function that I used from someone else. This is linked as a comment in the code.
 
 ``` javascript
 const addLabelsToBarChart = (svg, categories, labelWidth, barSpacing) => {
@@ -135,7 +135,7 @@ Here you can see the [example](https://codepen.io/zakariachowdhury/pen/EZeGJy) I
 
 ![image](https://user-images.githubusercontent.com/8048514/68938890-9210f200-079f-11ea-98ee-403edad5dfd0.png)
 
-Here you see the main code the donut chart uses to create the donut-like shape. This code is just one blob. There is no structure to it and lacks comments. It reminds me of the spaghetti code I used to write with jQuery. This code became the base of my code. I then added structure to it and adopted it to my design.
+Here you see the main code that the donut chart uses to create the donut-like shape. This code is just one blob. There is no structure to it and lacks comments. It reminds me of the spaghetti code I used to write with jQuery. This code became the base of my code. I then added structure to it and adapted it to my design.
 
 ``` javascript
 var radius = Math.min(width, height) / 2;
