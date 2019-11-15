@@ -19,6 +19,12 @@ In the final solution, I first fetch every main category with its respective ter
 
 [See the page](https://github.com/MartijnKeesmaat/functional-programming/wiki/Quest-for-the-query)
 
+
+## How I adapted the example code and made it my own
+I reference the code I used when I use it in its entirety. For example with this wrap function. These types of functions are easily referenced. Libraries I use like D3 and examples I used as a base are referenced as an acknowledgment in the read.me. Below this code block, I show how I adapted the examples and made them my own.
+
+[See the page](https://github.com/MartijnKeesmaat/functional-programming/wiki/How-I-adapted-the-example-code-and-made-it-my-own)
+
 <br>
 <br>
 
