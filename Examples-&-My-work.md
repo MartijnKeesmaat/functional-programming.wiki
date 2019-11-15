@@ -172,7 +172,7 @@ const addColorPalette = () => {
 
 ```
 
-### Adding functionality
+## Adding functionality
 #### Default text
 This function adds the text to the center of the donut. This text is later updated with a mouseover to show the value of the category.
 
@@ -232,7 +232,7 @@ const addLegend = (categories, colorPalette) => {
 }
 ```
 
-# Donut part hover
+#### Donut part hover
 The original donut already had a hover effect. I removed this code and used my own. The code was removed since it simply had too much code for what it did.
 
 ``` javascript
