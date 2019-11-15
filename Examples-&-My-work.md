@@ -176,7 +176,7 @@ const addColorPalette = () => {
 #### Default text
 This function adds the text to the center of the donut. This text is later updated with a mouseover to show the value of the category.
 
-```
+``` javascript
 function addDefaultText(categories, width, height) {
   const defaultText = d3
     .select('.pie')
