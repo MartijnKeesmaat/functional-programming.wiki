@@ -19,7 +19,7 @@ Just 8 bars created with a `rect` elements that have a navy blue fill. Above tho
 
 This is the code that creates these bars. Since I followed the FCC course I gained the basic knowledge to use D3. Then I used that basic knowledge, created a custom design and coded the graph.
 
-# What I created
+# How I adopted it
 ![image](https://user-images.githubusercontent.com/8048514/68936625-3f353b80-079b-11ea-974f-0cb27ee50d40.png)
 Here you see the result I created from the example. 
 - Changed the orientation of the bars to horizontal.
