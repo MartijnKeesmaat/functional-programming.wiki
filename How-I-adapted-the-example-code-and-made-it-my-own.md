@@ -1,4 +1,4 @@
-I reference the code I used when I use it in its entirety. For example with this wrap function. These types of functions are easily referenced. Libraries I use like D3 and examples I used as a base are referenced as an acknowledgement in the read.me. Below this code block, I show how I adapted the examples and made them my own.
+The code I use in its entirety is referenced in the code. For example with this wrap function below. These types of functions are easily referenced. Libraries I use like D3 or the examples I've used as a base are referenced as an acknowledgment in the readme. Below this code block, I show how I adapted the examples and made them my own.
 
 
 ``` js
