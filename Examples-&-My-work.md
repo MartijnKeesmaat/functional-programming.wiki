@@ -1,3 +1,33 @@
+I reference the code I used when I use it in its entirety. For example with this wrap function. These types of functions are easily referenced. Libraries I use like D3 and examples I used as a base are referenced as an acknowledgement in the read.me. Below this code block, I show how I adapted the examples and made them my own.
+
+
+``` js
+// https://bl.ocks.org/guypursey/f47d8cd11a8ff24854305505dbbd8c07
+export function wrap(text, width) {
+  text.each(function () {
+    let text = d3.select(this),
+      words = text.text().split(/\s+/).reverse(),
+      word,
+      line = [],
+      lineNumber = 0,
+      lineHeight = 1.1, // ems
+      y = text.attr("y"),
+      dy = parseFloat(text.attr("dy")),
+      tspan = text.text(null).append("tspan").attr("x", 0).attr("y", y).attr("dy", dy + "em")
+    while (word = words.pop()) {
+      line.push(word)
+      tspan.text(line.join(" "))
+      if (tspan.node().getComputedTextLength() > width) {
+        line.pop()
+        tspan.text(line.join(" "))
+        line = [word]
+        tspan = text.append("tspan").attr("x", 0).attr("y", y).attr("dy", `${++lineNumber * lineHeight + dy}em`).text(word)
+      }
+    }
+  })
+}
+```
+
 # Bar chart
 I learned how the build the most basic chart from [FCC](https://www.freecodecamp.org/learn/data-visualization/data-visualization-with-d3/add-a-hover-effect-to-a-d3-element). Below you see the screenshot of how this chart looks.
 
