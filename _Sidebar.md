@@ -3,6 +3,8 @@
 - [Concept](https://github.com/MartijnKeesmaat/functional-programming/wiki/Concept)
 - [Design](https://github.com/MartijnKeesmaat/functional-programming/wiki/Design)
 - [Quest for the query](https://github.com/MartijnKeesmaat/functional-programming/wiki/Quest-for-the-query)
+- [How I adapted the example code and made it my own](https://github.com/MartijnKeesmaat/functional-programming/wiki/How-I-adapted-the-example-code-and-made-it-my-own)
+
 
 ### Notes & thoughts
 - [Functional programming in Javascript](https://github.com/MartijnKeesmaat/functional-programming/wiki/Functional-programming-in-Javascript)
